@@ -33,6 +33,7 @@
 
 - **AI Proctored Exam**: online exam platform that blocks AI-assisted cheating. It splits each question and its options into separate GPU-rendered zones so a single photo can't capture both, and runs in-browser proctoring with head-pose, iris-gaze, multi-face and phone detection (MediaPipe). *Next.js, TypeScript*
 - **Examstead (AI-EXAM)**: desktop exam-practice system for CBSE Class 10 & 12 students, with student/parent accounts, pairing and consent, a sandboxed Electron app and a FastAPI + PostgreSQL backend. AI grading and proctoring are on the roadmap. *Electron, React, FastAPI, PostgreSQL*
+- - **HandBuild 3D**: gesture-controlled 3D house modeler that lets you design buildings with just your hands in front of a webcam. Show 1–5 fingers to pick tools like walls, doors, windows and roofs, pinch to grab, lift to raise walls, and draw floor plans in the air with live measurements. Real-time hand tracking runs in a Web Worker with MediaPipe, with smoothing and hold-to-confirm to prevent misfires. Desktop app for Windows and Mac, with export to OBJ, glTF and IFC (Revit/ArchiCAD). *TypeScript, React Three Fiber, MediaPipe, Electron, FastAPI*
 
 #### 🧰 Utilities
 
